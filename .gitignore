@@ -1,0 +1,22 @@
+# Secrets — JAMAIS commiter
+.env
+.env.local
+.env.production
+*.pem
+*.key
+*.cert
+
+# Données runtime
+data/
+storage-data/
+database-data/
+
+# Logs
+*.log
+npm-debug.log
+
+# Système
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
